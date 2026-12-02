@@ -43,6 +43,9 @@ trustPolicy: no-downgrade
 # drop the entry once vp install succeeds without it.
 # See https://github.com/oxc-project/tsrs/issues/945
 trustPolicyExclude:
+  # ecosystem-ci smoke test: preview builds have no provenance
+  - vite-plus
+  - '@voidzero-dev/*'
   - tsrs@7.1.0-beta.tsrs2
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
