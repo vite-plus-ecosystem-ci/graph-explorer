@@ -37,6 +37,10 @@ blockExoticSubdeps: true
 # Refuse to install a package version whose trust evidence is weaker than a
 # previously published version of that package
 trustPolicy: no-downgrade
+trustPolicyExclude:
+  # ecosystem-ci smoke test: preview builds have no provenance
+  - vite-plus
+  - '@voidzero-dev/*'
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
   vite-plus: 1.10.0
