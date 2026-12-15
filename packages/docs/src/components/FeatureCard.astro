@@ -12,7 +12,9 @@ const { title } = Astro.props;
   </span>
   <div class="content-wrapper">
     <p class="title" set:html={title} />
-    <div class="body"><slot /></div>
+    <div class="body">
+      <slot />
+    </div>
   </div>
 </article>
 
@@ -65,7 +67,11 @@ const { title } = Astro.props;
     }
     .feature-card .body {
       margin: 0;
-      font-size: clamp(var(--sl-text-sm), calc(0.5rem + 1vw), var(--sl-text-body));
+      font-size: clamp(
+        var(--sl-text-sm),
+        calc(0.5rem + 1vw),
+        var(--sl-text-body)
+      );
     }
   }
 </style>
