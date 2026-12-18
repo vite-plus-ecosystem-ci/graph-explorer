@@ -37,6 +37,10 @@ blockExoticSubdeps: true
 # Refuse to install a package version whose trust evidence is weaker than a
 # previously published version of that package
 trustPolicy: no-downgrade
+trustPolicyExclude:
+  # ecosystem-ci smoke test: preview builds have no provenance
+  - vite-plus
+  - '@voidzero-dev/*'
 
 # Declare type packages that these dependencies import without declaring.
 # pnpm's default layout hoists every package into node_modules/.pnpm/node_modules,
